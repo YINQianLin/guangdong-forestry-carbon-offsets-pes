@@ -48,11 +48,11 @@ We compiled **15 documented forestry and blue-carbon transactions** in Guangdong
 
 ---
 
-## 3. Repository Structure & Quick Start
+## 3. Repository Structure
 
 ```bash
-pip install numpy pandas matplotlib
-python src/carbon_market_equilibrium.pyium, python
+data: guangdong_forestry_carbon_transactions.csv
+main code: equilibrium.py
 
 ```
 ---
