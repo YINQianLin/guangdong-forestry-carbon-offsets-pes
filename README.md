@@ -49,9 +49,17 @@ We compiled **15 documented forestry and blue-carbon transactions** in Guangdong
 ## 3. Repository Structure
 
 ```bash
-data: guangdong_forestry_carbon_transactions.csv
-main code: equilibrium.py
-
+guangdong-forestry-carbon-offsets-pes/
+├── README.md
+├── data/
+|   ├── GD_carbon2005_2030.csv           # carbon sink data of 21cities in GD
+│   └── carbon_transactions.csv          # transactions data in GD
+├── figures/
+│   ├── guangdong_21cities_carbon_dynamics.png      
+│   └── equilibrium_crowding_out.png      
+└── src/
+    ├── spatial_carbon_analysis.py
+    └── carbon_market_equilibrium.py
 ```
 ---
 ## 4. Key References
