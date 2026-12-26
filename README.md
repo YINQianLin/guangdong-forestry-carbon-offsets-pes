@@ -2,8 +2,6 @@
 
 An interdisciplinary environmental economics project combining **spatial land-use forecasting (PLUS–InVEST)**, **partial-equilibrium carbon market modeling**, and **first-hand institutional fieldwork** across Guangdong Province, China (one of China's earliest subnational Emissions Trading System pilots).
 
-> 🏆 *Adapted from an award-winning research project (Provincial Grand Prize / Special Prize, China 'Challenge Cup' Academic Competition, 2025), whose policy brief was presented at the Longmen County Government Forum to inform local 15th Five-Year Plan decarbonization strategies.*
-
 ---
 
 ## 1. Research Motivation
